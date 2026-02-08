@@ -1,0 +1,116 @@
+/* ===== Tablets (≤ 992px) ===== */
+@media (max-width: 992px) {
+  .slider img {
+    height: 520px;
+  }
+
+  .slider .text-area {
+    left: 40%;
+    font-size: 1.7em;
+  }
+
+  .services-wrapper,
+  .product-list {
+    gap: 20px;
+  }
+
+  .contact-container {
+    gap: 30px;
+  }
+}
+
+/* ===== Mobiles (≤ 768px) ===== */
+@media (max-width: 768px) {
+  /* Header */
+  .header-menu {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .logo,
+  .menu {
+    flex: 100%;
+    justify-content: center;
+    padding: 10px;
+  }
+
+  .menu ul {
+    justify-content: center;
+  }
+
+  /* Slider */
+  .slider img {
+    height: 360px;
+  }
+
+  .slider .text-area {
+    left: 50%;
+    top: 45%;
+    transform: translate(-50%, -50%);
+    font-size: 1.3em;
+    text-align: center;
+  }
+
+  /* Services */
+  .services-wrapper {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  /* Products */
+  .product-list {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  /* Contact */
+  .contact-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .contact-form {
+    width: 100%;
+  }
+}
+
+/* ===== Small Phones (≤ 480px) ===== */
+@media (max-width: 480px) {
+  /* Header */
+  .logo img {
+    max-height: 38px;
+  }
+
+  .menu ul li a {
+    font-size: 1em;
+    padding: 6px 10px;
+  }
+
+  /* Slider */
+  .slider img {
+    height: 280px;
+  }
+
+  .slider .text-area {
+    font-size: 1.1em;
+  }
+
+  /* Headings */
+  .about-container h2,
+  .services-section h2,
+  #products h2,
+  .partners-section h2,
+  #contact h2 {
+    font-size: 1.8em;
+  }
+
+  /* Footer */
+  .footer p {
+    font-size: 0.95em;
+  }
+
+  .footer .links img {
+    width: 38px;
+    height: 38px;
+  }
+}
